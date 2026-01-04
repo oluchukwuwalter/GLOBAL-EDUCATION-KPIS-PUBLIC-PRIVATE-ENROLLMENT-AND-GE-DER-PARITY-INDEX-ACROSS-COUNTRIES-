@@ -3,7 +3,7 @@ An insight into the UNECO Education Dataset (Edstat.csv) for Public/Private Enro
 
 # DATA ANALYSIS AND VISUALIZATION (COMP11108) COURSEWORK
 
-## Design and Implementation of Car Dealer Management System
+## GLOBAL INSIGHT OF UNESCO DATASET FOR THE PUBLIC/PRIVATE ENROLLMENT AND GENDER PARITY INDEX 
 
 ### Group Members Details
 
